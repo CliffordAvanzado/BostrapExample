@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshBite | Modern Webpage</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom Styling -->
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .card img {
+            height: 220px;
+            object-fit: cover;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            transition: 0.3s;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-black shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">FreshBite</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Products</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Call to Action (Top Section) -->
+<section class="bg-warning text-center py-5">
+    <div class="container">
+        <h1 class="fw-bold">Fresh & Healthy Fruits</h1>
+        <p class="lead">Eat clean. Stay healthy. Live better.</p>
+        <a href="#" class="btn btn-dark mt-3">Explore Now</a>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-5 text-center">
+    <div class="container">
+        <h2 class="fw-bold mb-4">Why Choose Us?</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <h5>100% Organic</h5>
+                <p>All our fruits are naturally grown with no harmful chemicals.</p>
+            </div>
+            <div class="col-md-4">
+                <h5>Fresh Delivery</h5>
+                <p>We deliver directly from farms to your table.</p>
+            </div>
+            <div class="col-md-4">
+                <h5>Affordable Prices</h5>
+                <p>Healthy eating shouldn't be expensive.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Products Section -->
+<div class="container my-5">
+    <h2 class="text-center fw-bold mb-4">Our Fruits</h2>
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://www.seriouseats.com/thmb/l0zyUvDz-zPi93JZfTkYhGujpJs=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/SEA-GrosMichelBanana-GettyImages-1158613243-84505fb4ee2c4430b3c8df1bd0e9c326.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Banana</h5>
+                    <p class="card-text">Rich in potassium and perfect for energy boost.</p>
+                    <a href="#" class="btn btn-outline-dark">Details</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://assets.clevelandclinic.org/transform/cd71f4bd-81d4-45d8-a450-74df78e4477a/Apples-184940975-770x533-1_jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Apple</h5>
+                    <p class="card-text">An apple a day keeps the doctor away.</p>
+                    <a href="#" class="btn btn-outline-dark">Details</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDh6RmUj-ZuZw_77mK_iQzGxg1R46_hVjSxg&s" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Mango</h5>
+                    <p class="card-text">Sweet tropical fruit loved around the world.</p>
+                    <a href="#" class="btn btn-outline-dark">Details</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-black text-white text-center py-3">
+    <p class="mb-0">&copy; 2026 FreshBite. Designed with Bootstrap.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
